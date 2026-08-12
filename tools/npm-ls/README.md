@@ -1,0 +1,7 @@
+# npm-ls — linked to Monorepo Tool (JS_FE24_BE22)
+
+FE Node 24 / BE Node 22
+
+```bash
+npm run tool:npm-ls
+```
