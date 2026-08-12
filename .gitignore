@@ -1,0 +1,17 @@
+node_modules/
+frontend_js/node_modules/
+backend_js/node_modules/
+packages/*/node_modules/
+frontend_js/dist/
+packages/*/dist/
+coverage/
+.nyc_output/
+reports/*
+!reports/.gitkeep
+*.log
+.DS_Store
+.vite/
+_generate_monorepo.py
+_populate_all.ps1
+_populate_results.json
+__pycache__/

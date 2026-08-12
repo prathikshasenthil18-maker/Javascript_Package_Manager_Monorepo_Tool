@@ -1,0 +1,8 @@
+Scenario 2 Split-Versions Package Manager / Monorepo Tool
+Branch: JS_FE24_BE18
+Frontend Node: 24 (ES2024+ / Node.js 24)
+Backend Node: 18 (ES2022 / Node.js 18)
+
+USER -> MonorepoDashboard(frontend_js) -> Monorepo API(backend_js)
+     -> WorkspaceManager -> Discovery/Resolver/Graph/Install/Build/Test
+     -> packages/utils, packages/core, packages/demo-app
