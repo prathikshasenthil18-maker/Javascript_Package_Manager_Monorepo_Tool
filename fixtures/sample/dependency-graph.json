@@ -1,0 +1,6 @@
+{
+  "edges": [
+    { "from": "@monorepo/core", "to": "@monorepo/utils", "kind": "workspace" },
+    { "from": "@monorepo/demo-app", "to": "@monorepo/core", "kind": "workspace" }
+  ]
+}
