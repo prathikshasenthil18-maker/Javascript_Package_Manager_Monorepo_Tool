@@ -1,0 +1,4 @@
+{
+  "packages": ["@monorepo/utils", "@monorepo/core", "@monorepo/demo-app"],
+  "expected_build_order": ["@monorepo/utils", "@monorepo/core", "@monorepo/demo-app"]
+}
