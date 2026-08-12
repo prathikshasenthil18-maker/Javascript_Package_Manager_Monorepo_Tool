@@ -1,0 +1,5 @@
+{
+  "name": "javascript-package-manager-monorepo-tool",
+  "packages": ["packages/*"],
+  "preferHoistedInstall": true
+}
